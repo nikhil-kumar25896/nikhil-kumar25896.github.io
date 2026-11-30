@@ -47,7 +47,7 @@
 .scale-work .sw-book {
   display: grid;
   grid-template-columns: minmax(205px, .8fr) minmax(0, 2.2fr);
-  grid-template-rows: repeat(4, auto) 1fr;
+  grid-template-rows: repeat(5, auto) 1fr;
   gap: .25rem clamp(1.3rem, 4vw, 3.75rem);
   min-width: 0;
   padding: 0;
@@ -78,6 +78,7 @@
 .scale-work .sw-choice-2 { grid-row: 2; }
 .scale-work .sw-choice-3 { grid-row: 3; }
 .scale-work .sw-choice-4 { grid-row: 4; }
+.scale-work .sw-choice-5 { grid-row: 5; }
 .scale-work .sw-icon,
 .scale-work .sw-next {
   display: block;
@@ -110,7 +111,7 @@
   z-index: 1;
 }
 .scale-work .sw-panels {
-  grid-row: 1 / 6;
+  grid-row: 1 / 7;
   grid-column: 2;
   min-width: 0;
   align-self: start;
@@ -122,10 +123,11 @@
   border-radius: 13px;
   padding: clamp(1.35rem, 3vw, 2.5rem);
 }
-.scale-work #sw-capacity:checked ~ .sw-panels #sw-capacity-story,
-.scale-work #sw-inference:checked ~ .sw-panels #sw-inference-story,
-.scale-work #sw-upgrades:checked ~ .sw-panels #sw-upgrades-story,
-.scale-work #sw-assets:checked ~ .sw-panels #sw-assets-story { display: block; }
+.scale-work #sw-exports:checked ~ .sw-panels #sw-exports-story,
+.scale-work #sw-access:checked ~ .sw-panels #sw-access-story,
+.scale-work #sw-reliability:checked ~ .sw-panels #sw-reliability-story,
+.scale-work #sw-review:checked ~ .sw-panels #sw-review-story,
+.scale-work #sw-cost:checked ~ .sw-panels #sw-cost-story { display: block; }
 .scale-work .sw-story .sw-topic,
 .scale-work .sw-flow figcaption,
 .scale-work .sw-result strong {
@@ -235,7 +237,7 @@
 @media (max-width: 740px) {
   .scale-work .sw-book {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto auto auto;
+    grid-template-rows: repeat(4, auto);
     gap: .4rem;
   }
   .scale-work .sw-choice {
@@ -248,7 +250,8 @@
   .scale-work .sw-choice-2 { grid-row: 1; grid-column: 2; }
   .scale-work .sw-choice-3 { grid-row: 2; grid-column: 1; }
   .scale-work .sw-choice-4 { grid-row: 2; grid-column: 2; }
-  .scale-work .sw-panels { grid-column: 1 / -1; grid-row: 3; margin-top: .7rem; }
+  .scale-work .sw-choice-5 { grid-row: 3; grid-column: 1 / -1; }
+  .scale-work .sw-panels { grid-column: 1 / -1; grid-row: 4; margin-top: .7rem; }
 }
 @media (max-width: 460px) {
   .scale-work .sw-next { display: none; }
