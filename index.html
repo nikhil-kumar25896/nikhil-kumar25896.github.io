@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091217"><meta name="description" content="Nikhil Kumar is a platform and reliability engineer in Bengaluru. Explore his work on multi-region Kubernetes, GPU inference, cloud capacity and open-source engineering tools.">
+<meta property="og:type" content="website"><meta property="og:title" content="Nikhil Kumar · Infrastructure at scale"><meta property="og:description" content="Production engineering decisions, Kubernetes tooling and a career in cloud infrastructure.">
+<title>Nikhil Kumar · Infrastructure at scale</title>
+<link rel="icon" href="assets/monogram.svg" type="image/svg+xml"><link rel="preload" href="assets/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="cases.css"><script src="terrain.js" defer></script><script src="navigation.js" defer></script>
+</head><body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container bar"><a class="brand" href="#top" aria-label="Nikhil Kumar, home"><span class="logo">nk<span>.</span></span><span class="brand-name">Nikhil Kumar</span></a>
+<nav class="main-nav" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Open source</a><a href="#expertise">Toolkit</a><a href="#contact">Contact</a></nav><button type="button" class="jump" aria-label="Find a section" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><kbd>⌘ K</kbd></button>
+<details class="mobile-menu"><summary aria-label="Navigation menu"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><nav aria-label="Mobile navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Open source</a><a href="#expertise">Toolkit</a><a href="#contact">Contact</a></nav></details></div></header>
+<main id="main"><section class="hero" aria-labelledby="hero-title"><canvas id="terrain" aria-hidden="true"></canvas>
+<div class="hero-intro container"><div class="profile-id"><span class="profile-initials" aria-hidden="true">NK</span><span>DevOps Engineer <em>@ RingCentral</em></span></div>
+<h1 id="hero-title">Nikhil Kumar<span>.</span></h1><p class="hero-claim">I scale Kubernetes and AI infrastructure.</p>
+<p class="lede">I help teams run workloads across regions, find room for the next deployment, and keep production healthy through upgrades.</p>
+<div class="hero-actions"><a class="button primary" href="#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m2.7 8 9.3-5 9.3 5-9.3 5-9.3-5Zm0 4 9.3 5 9.3-5m-18.6 4 9.3 5 9.3-5"/></svg>Explore my work</a><a class="button secondary" href="assets/nikhil-kumar-cv.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-4.5-4.5 4.5 4.5 4.5-4.5M4 15.5V20h16v-4.5"/></svg>Download CV</a></div>
+<div class="hero-social"><a href="https://github.com/nikhil-kumar25896"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4.2 1.1-4.2-2-6-2.5m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 4.9 4.9 0 0 0-.1-3.6s-1.2-.4-4 1.5a13.4 13.4 0 0 0-7.2 0c-2.8-1.9-4-1.5-4-1.5a4.9 4.9 0 0 0-.1 3.6 5.4 5.4 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.4 7a3.3 3.3 0 0 0-.9 2.6v3.8" transform="translate(1 1) scale(.91)"/></svg>GitHub</a><a href="https://www.linkedin.com/in/nikhil-kumar-309919108/"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10.3v7m4.1 0v-7m0 3.1c0-4.2 5.1-4.6 5.1-.7v4.6"/><circle cx="7.5" cy="6.9" r=".7"/></svg>LinkedIn</a><a href="mailto:nikhil.kumar25896@gmail.com"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>Email</a></div></div>
+<div class="hero-foot container"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M19 10.3c0 4.5-7 10.4-7 10.4S5 14.8 5 10.3a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg> Bengaluru, India</span><a href="#work"><i></i>Engineering case studies</a></div></section>
+<section class="scale-work" id="work" aria-labelledby="scale-work-title">
+  <div class="sw-wrap">
+    <div class="sw-heading">
+      <h2 id="scale-work-title">Engineering at scale</h2>
+      <p>Four decisions from running Kubernetes and AWS infrastructure across regions.</p>
+    </div>
+
+    <svg class="sw-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="sw-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4.5 9 5 9-5M3 17l9 5 9-5"/></symbol>
+      <symbol id="sw-chip" viewBox="0 0 24 24"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><rect x="9.2" y="9.2" width="5.6" height="5.6" rx=".7"/></symbol>
+      <symbol id="sw-cycle" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-13.6-4.7L3.5 9m0-5v5h5M4 13a8 8 0 0 0 13.6 4.7l2.9-2.7m0 5v-5h-5"/></symbol>
+      <symbol id="sw-route" viewBox="0 0 24 24"><path d="M5 7v9a3 3 0 0 0 3 3h8M7 5h9a3 3 0 0 1 3 3v8"/><circle cx="5" cy="5" r="2.3"/><circle cx="19" cy="19" r="2.3"/></symbol>
+      <symbol id="sw-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    </svg>
+
+    <fieldset class="sw-book">
+      <legend class="sw-sr">Choose an engineering case study</legend>
+
+      <input class="sw-radio" type="radio" name="nk-engineering-case" id="sw-capacity" aria-controls="sw-capacity-story" checked>
+      <label class="sw-choice sw-choice-1" for="sw-capacity">
+        <svg class="sw-icon" aria-hidden="true"><use href="#sw-layers"/></svg>
+        <span>Kubernetes capacity</span>
+        <svg class="sw-next" aria-hidden="true"><use href="#sw-arrow"/></svg>
+      </label>
+      <input class="sw-radio" type="radio" name="nk-engineering-case" id="sw-inference" aria-controls="sw-inference-story">
+      <label class="sw-choice sw-choice-2" for="sw-inference">
+        <svg class="sw-icon" aria-hidden="true"><use href="#sw-chip"/></svg>
+        <span>GPU inference</span>
+        <svg class="sw-next" aria-hidden="true"><use href="#sw-arrow"/></svg>
+      </label>
+      <input class="sw-radio" type="radio" name="nk-engineering-case" id="sw-upgrades" aria-controls="sw-upgrades-story">
+      <label class="sw-choice sw-choice-3" for="sw-upgrades">
+        <svg class="sw-icon" aria-hidden="true"><use href="#sw-cycle"/></svg>
+        <span>Production upgrades</span>
+        <svg class="sw-next" aria-hidden="true"><use href="#sw-arrow"/></svg>
+      </label>
+      <input class="sw-radio" type="radio" name="nk-engineering-case" id="sw-assets" aria-controls="sw-assets-story">
+      <label class="sw-choice sw-choice-4" for="sw-assets">
+        <svg class="sw-icon" aria-hidden="true"><use href="#sw-route"/></svg>
+        <span>Regional asset delivery</span>
+        <svg class="sw-next" aria-hidden="true"><use href="#sw-arrow"/></svg>
+      </label>
+
+      <div class="sw-panels">
+        <article class="sw-story" id="sw-capacity-story" aria-labelledby="sw-capacity-title">
+          <p class="sw-topic">Kubernetes / Capacity planning</p>
+          <h3 id="sw-capacity-title">Would the next workloads fit?</h3>
+          <p>New stateful workloads were due to land in several regions. I sized the pods, including their sidecars, then added their requests to the workloads and system processes already on each node pool.</p>
+          <figure class="sw-flow">
+            <figcaption>Scheduling model</figcaption>
+            <ol>
+              <li><span>Pod requests</span><small>Application + sidecars</small></li>
+              <li><span>Pool demand</span><small>Existing + proposed</small></li>
+              <li><span>Regional fit</span><small>Allocatable CPU + memory</small></li>
+            </ol>
+          </figure>
+          <p class="sw-result"><strong>Decision</strong>Every region I checked had enough schedulable capacity. I recommended keeping the existing node-pool limits.</p>
+        </article>
+
+        <article class="sw-story" id="sw-inference-story" aria-labelledby="sw-inference-title">
+          <p class="sw-topic">Model serving / Karpenter</p>
+          <h3 id="sw-inference-title">Why was a GPU replica still waiting?</h3>
+          <p>An inference service requested another replica, but the pod stayed pending. I followed its request from Kubernetes through Karpenter to the EC2 provisioning response.</p>
+          <figure class="sw-flow">
+            <figcaption>Provisioning path</figcaption>
+            <ol>
+              <li><span>Scheduler</span><small>GPU pod waiting</small></li>
+              <li><span>Node pool</span><small>On-demand ceiling</small></li>
+              <li><span>EC2 Spot</span><small>Instance availability</small></li>
+            </ol>
+          </figure>
+          <p class="sw-result"><strong>Finding</strong>The on-demand pool had reached its limit. EC2 had no matching Spot capacity, even with quota available. Those were the two constraints the team could act on.</p>
+        </article>
+
+        <article class="sw-story" id="sw-upgrades-story" aria-labelledby="sw-upgrades-title">
+          <p class="sw-topic">Amazon EKS / Production operations</p>
+          <h3 id="sw-upgrades-title">When is a cluster upgrade finished?</h3>
+          <p>During a production EKS upgrade, I tracked worker replacement and compared service health with a pre-change baseline. The version number was only the first check.</p>
+          <figure class="sw-flow">
+            <figcaption>Upgrade checks</figcaption>
+            <ol>
+              <li><span>Baseline</span><small>Workloads + alerts</small></li>
+              <li><span>Rotation</span><small>Worker readiness</small></li>
+              <li><span>Verification</span><small>DNS + reconciliation</small></li>
+            </ol>
+          </figure>
+          <p class="sw-result"><strong>Outcome</strong>I verified that the old workers were gone, DNS and workload checks passed, and Flux was reconciling again before closing out the upgrade.</p>
+        </article>
+
+        <article class="sw-story" id="sw-assets-story" aria-labelledby="sw-assets-title">
+          <p class="sw-topic">Amazon S3 / Regional replication</p>
+          <h3 id="sw-assets-title">Which assets should cross regions?</h3>
+          <p>Services in another region needed a local copy of release assets. The source bucket held other data, so I worked on an S3 replication rule scoped to the release prefix.</p>
+          <figure class="sw-flow">
+            <figcaption>Replication path</figcaption>
+            <ol>
+              <li><span>Source bucket</span><small>Release prefix</small></li>
+              <li><span>Replication</span><small>Filtered object versions</small></li>
+              <li><span>Regional copy</span><small>Local reads</small></li>
+            </ol>
+          </figure>
+          <p class="sw-result"><strong>Verification</strong>I confirmed the live rule and its permissions covered the intended prefix, then checked how incoming replicas interacted with the destination’s disaster recovery policy.</p>
+        </article>
+      </div>
+    </fieldset>
+  </div>
+</section>
+
+<section class="career section" id="experience" aria-labelledby="career-title"><div class="container">
+<div class="section-lead"><span class="eyebrow">Experience</span><h2 id="career-title">Where I’ve worked</h2></div>
+<div class="career-grid"><aside class="career-note"><h3>How I approach scale</h3><p>When a pod is waiting, I start with what the scheduler can actually place. A cluster can have spare CPU and still lack the memory, GPU or node shape a workload needs.</p><div class="metric"><strong>6+</strong><span>years in infrastructure</span></div><div class="metric"><strong>25%</strong><span>lower cloud costs at Tekion</span></div><div class="metric"><strong>20%</strong><span>less approval time at RingCentral</span></div></aside>
+<div class="timeline"><article class="role"><div class="role-date">Feb 2025 – Present</div><div class="role-body"><h3>RingCentral</h3><p class="job">DevOps Engineer <span>·</span> Bengaluru</p><p>I work on the infrastructure behind regional services, from EKS upgrades and GPU placement to Terraform review and alert delivery.</p><p>Brought Terraform plans, lint, security and cost checks into merge requests. Introducing code owners for backend services cut approval turnaround time by 20%.</p><div class="tech">EKS · Karpenter · Terraform · GitLab CI</div></div></article><article class="role"><div class="role-date">May 2024 – Jan 2025</div><div class="role-body"><h3>Tekion Corp</h3><p class="job">DevOps Engineer <span>·</span> Bengaluru</p><p>I moved applications from ECS to EKS and ran Kubernetes-based GitLab runners for application delivery.</p><p>Used Kubecost to find overprovisioned workloads and right-sized them, reducing cloud infrastructure costs by 25%.</p><div class="tech">Kubernetes · Kubecost · Helm · AWS</div></div></article><article class="role"><div class="role-date">Jan 2020 – May 2024</div><div class="role-body"><h3>Wolters Kluwer</h3><p class="job">DevOps Engineer <span>·</span> Chennai</p><p>I operated Kubernetes platforms, standardized deployments with Jenkins and Helm, and supported recovery planning on Azure.</p><p>Ran Elasticsearch and Logstash on Kubernetes and helped build a disaster recovery environment with AKS, Azure Container Registry and Application Gateway.</p><div class="tech">AKS · Jenkins · Helm · Elasticsearch</div></div></article></div></div></div></section>
+<section class="section projects" id="projects" aria-labelledby="projects-title"><div class="container"><div class="section-lead"><span class="eyebrow">Open source</span><h2 id="projects-title">Tools I’ve built</h2><p>Two ways to investigate Kubernetes, depending on what you need to know.</p></div>
+<div class="project-grid"><article class="project-card"><div class="project-visual radar-visual" aria-hidden="true"><div class="radar-screen"><i></i><i></i><i></i><b></b><b></b><b></b></div><div class="radar-labels"><span>Workloads</span><span>Nodes</span><span>NodePools</span></div></div>
+<div class="project-body"><span class="eyebrow">Capacity planning</span><h3>Kubernetes Capacity Radar</h3><p>A read-only dashboard for spotting wasted capacity and scheduling risks. It brings workload requests, node utilization and Karpenter constraints into one review.</p><p class="tech">Next.js · FastAPI · Kubernetes</p><a class="repo-link" href="https://github.com/nikhil-kumar25896/AI-K8s-Capacity-Radar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4.2 1.1-4.2-2-6-2.5m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 4.9 4.9 0 0 0-.1-3.6s-1.2-.4-4 1.5a13.4 13.4 0 0 0-7.2 0c-2.8-1.9-4-1.5-4-1.5a4.9 4.9 0 0 0-.1 3.6 5.4 5.4 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.4 7a3.3 3.3 0 0 0-.9 2.6v3.8" transform="translate(1 1) scale(.91)"/></svg>View Capacity Radar</a></div></article>
+<article class="project-card"><div class="project-visual terminal-visual" aria-label="Inspector shortcut examples"><div class="term"><div class="term-title"><i></i>K9s / Inspector</div><div><kbd>Shift + B</kbd><span>Debug pod failure</span></div><div><kbd>Shift + U</kbd><span>Review rollout</span></div><div><kbd>Shift + K</kbd><span>Inspect capacity</span></div></div></div><div class="project-body"><span class="eyebrow">Cluster diagnostics</span><h3>K9s AI Inspector</h3><p>A K9s plugin that gathers evidence about pod failures, stuck rollouts and node pressure from the terminal. Engineers can inspect it directly or use an AI provider to help interpret it.</p><p class="tech">Bash · Python · K9s</p><a class="repo-link" href="https://github.com/nikhil-kumar25896/k9s-AI"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4.2 1.1-4.2-2-6-2.5m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 4.9 4.9 0 0 0-.1-3.6s-1.2-.4-4 1.5a13.4 13.4 0 0 0-7.2 0c-2.8-1.9-4-1.5-4-1.5a4.9 4.9 0 0 0-.1 3.6 5.4 5.4 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.4 7a3.3 3.3 0 0 0-.9 2.6v3.8" transform="translate(1 1) scale(.91)"/></svg>View K9s AI Inspector</a></div></article></div></div></section>
+<section class="section skills" id="expertise" aria-labelledby="expertise-title"><div class="container">
+<div class="section-lead"><span class="eyebrow">Toolkit</span><h2 id="expertise-title">Tools behind the work</h2></div>
+<div class="stack-grid"><div><h3>Provision &amp; schedule</h3><p>AWS, Azure, Terraform, Kubernetes, Karpenter, EKS, AKS</p></div><div><h3>Build &amp; release</h3><p>GitLab CI/CD, Jenkins, FluxCD, Helm, Docker, Python, Bash</p></div><div><h3>Observe &amp; recover</h3><p>Prometheus, Grafana, PagerDuty, Splunk, Elasticsearch, Kubecost</p></div></div>
+<div class="qualifications"><div><span class="eyebrow">Education</span><h3>B.Tech in Information Technology</h3><p>VIT University · GPA 8.64</p></div><div><span class="eyebrow">Certifications</span><ul><li>Certified Kubernetes Administrator (CKA)</li><li>HashiCorp Certified Terraform Associate (003)</li><li>AWS Solutions Architect</li><li>Microsoft Azure Fundamentals (AZ-900)</li></ul></div></div></div></section></main>
+<footer id="contact"><div class="container"><div class="footer-main"><div><span class="eyebrow">Contact</span><h2>Get in touch<span>.</span></h2><p>For platform engineering roles, collaborations or a conversation about scaling infrastructure.</p></div><div><a class="contact-email" href="mailto:nikhil.kumar25896@gmail.com">nikhil.kumar25896@gmail.com</a><div class="hero-social"><a href="https://github.com/nikhil-kumar25896"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4.2 1.1-4.2-2-6-2.5m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 4.9 4.9 0 0 0-.1-3.6s-1.2-.4-4 1.5a13.4 13.4 0 0 0-7.2 0c-2.8-1.9-4-1.5-4-1.5a4.9 4.9 0 0 0-.1 3.6 5.4 5.4 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.4 7a3.3 3.3 0 0 0-.9 2.6v3.8" transform="translate(1 1) scale(.91)"/></svg>GitHub</a><a href="https://www.linkedin.com/in/nikhil-kumar-309919108/"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10.3v7m4.1 0v-7m0 3.1c0-4.2 5.1-4.6 5.1-.7v4.6"/><circle cx="7.5" cy="6.9" r=".7"/></svg>LinkedIn</a><a href="mailto:nikhil.kumar25896@gmail.com"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>Email</a></div></div></div><div class="footer-base"><span>© Nikhil Kumar</span><a href="#top">Back to top</a></div></div></footer>
+<dialog class="finder" aria-labelledby="finder-title"><div class="finder-head"><h2 id="finder-title">Jump to a section</h2><button class="finder-close" type="button" aria-label="Close section finder">Esc</button></div><label class="search-field"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search this portfolio" aria-label="Search sections" autocomplete="off"></label><nav aria-label="Section search results"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Open source</a><a href="#expertise">Toolkit</a><a href="#contact">Contact</a><a href="assets/nikhil-kumar-cv.pdf" download>Download CV</a></nav><p class="no-results" hidden>No matching sections.</p></dialog>
+</body></html>
