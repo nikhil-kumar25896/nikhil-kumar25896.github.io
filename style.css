@@ -38,7 +38,7 @@ kbd,.tech,.eyebrow { font-family: var(--mono); }
 .profile-id { display:inline-flex; align-items:center; gap:.65rem; border:1px solid #3a534e; background:#10251fe6; padding:.34rem .95rem; color:#d6e5e1; font-size:.88rem; font-weight:520; border-radius:3rem; }
 .profile-id em { font-style:normal; color:var(--mint); }
 .portrait { display:block; width:5.3rem; height:5.3rem; object-fit:cover; margin-top:1.15rem; padding:3px; background:#081916; border:1px solid #6eab98; border-radius:50%; box-shadow:0 0 0 5px #4eab8910; }
-.hero h1 { font-size:clamp(4rem,8.4vw,7.9rem); line-height:.99; margin-top:1rem; font-weight:650; letter-spacing:-.06em; color:#f2f8f5; }
+.hero h1 { font-size:clamp(4rem,8.4vw,7.9rem); line-height:.99; margin-top:1rem; font-weight:650; letter-spacing:-.025em; word-spacing:.035em; color:#f2f8f5; }
 .hero h1 span,footer h2 span { color:var(--mint); }
 .hero-claim { color:var(--mint); font-family:var(--mono); font-size:clamp(1.02rem,1.7vw,1.55rem); letter-spacing:-.035em; line-height:1.45; margin-top:1rem; }
 .lede { color:#bdcbd0; font-size:clamp(1rem,1.45vw,1.22rem); max-width:38rem; margin-top:.9rem; text-wrap:balance; line-height:1.65; }
@@ -130,7 +130,7 @@ footer h2 { font-size:clamp(3.1rem,5.3vw,5.2rem); }.footer-main p { max-width:30
  .project-grid { grid-template-columns:1fr; }.project-visual { height:12rem; }.stack-grid { grid-template-columns:1fr; gap:1.15rem; }.stack-grid>div { padding-top:.85rem; }.footer-main { flex-direction:column; align-items:flex-start; }
 }
 @media (max-width:32rem) {
- .hero-intro { min-height:0; padding-block:3rem 3.15rem; }.hero h1 { font-size:clamp(3.2rem,12vw,4.15rem); letter-spacing:-.05em; }.hero-claim { max-width:23rem; text-wrap:balance; }.hero-actions { width:min(100%,17rem); flex-direction:column; }.hero-actions .button { width:100%; }.lede { max-width:25rem; }.hero-foot i { width:.8rem; }
+ .hero-intro { min-height:0; padding-block:3rem 3.15rem; }.hero h1 { font-size:clamp(3.2rem,12vw,4.15rem); letter-spacing:-.025em; }.hero-claim { max-width:23rem; text-wrap:balance; }.hero-actions { width:min(100%,17rem); flex-direction:column; }.hero-actions .button { width:100%; }.lede { max-width:25rem; }.hero-foot i { width:.8rem; }
  .qualifications { grid-template-columns:1fr; gap:1.6rem; }.radar-visual { gap:1.25rem; }.term { width:85%; }.term div { font-size:.73rem; }.role-body h3 { font-size:1.6rem; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; } }
